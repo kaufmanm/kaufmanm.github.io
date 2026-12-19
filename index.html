@@ -1,0 +1,164 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Startseite Michael Kaufmann</title>
+<meta name="claude:search" content="Persönliche Startseite mit Open-Source-Software. Hebt den Habit-Tracker Tagwerk in einer Karte hervor und listet weitere Projekte zu Property Graph Markdown mit Links zu GitHub. Ruhiges, helles Layout mit Serifen-Titel, auch im Dunkelmodus.">
+<meta name="description" content="Open-Source-Software von Michael Kaufmann – Tagwerk und weitere Projekte rund um Wissensgraphen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f5f0;
+    --surface: #ffffff;
+    --text: #1d1c1a;
+    --muted: #6b675f;
+    --line: #e3dfd6;
+    --accent: #2f5d50;
+    --accent-soft: #e4eee9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141513;
+      --surface: #1c1e1b;
+      --text: #ecebe6;
+      --muted: #9c998f;
+      --line: #2e302c;
+      --accent: #8cc7b3;
+      --accent-soft: #1f2d28;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 72px 20px 48px;
+  }
+  header { margin-bottom: 56px; }
+  .handle {
+    font-size: 13px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 12px;
+  }
+  h1 {
+    font-family: Fraunces, Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(34px, 6vw, 48px);
+    line-height: 1.1;
+    margin: 0 0 16px;
+  }
+  .lead { color: var(--muted); font-size: 18px; margin: 0; max-width: 560px; }
+  h2 {
+    font-size: 13px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 500;
+    margin: 0 0 16px;
+  }
+  section + section { margin-top: 48px; }
+  a { color: inherit; }
+  .featured {
+    display: block;
+    text-decoration: none;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 28px;
+    transition: border-color .15s, transform .15s;
+  }
+  .featured:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .featured .tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 2px 10px;
+    margin-bottom: 14px;
+  }
+  .featured h3 {
+    font-family: Fraunces, Georgia, serif;
+    font-size: 30px;
+    font-weight: 600;
+    margin: 0 0 8px;
+  }
+  .featured p { margin: 0 0 18px; color: var(--muted); }
+  .cta { font-weight: 600; color: var(--accent); }
+  .source { margin: 12px 4px 0; font-size: 14px; color: var(--muted); }
+  .source a { color: var(--muted); }
+  .source a:hover { color: var(--accent); }
+  .chips { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips li { font-size: 13px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; color: var(--text); }
+  ul.projects { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  ul.projects li { border-bottom: 1px solid var(--line); }
+  ul.projects a {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding: 16px 2px;
+    text-decoration: none;
+  }
+  ul.projects a:hover .name { color: var(--accent); }
+  .name { font-weight: 600; }
+  .desc { color: var(--muted); font-size: 15px; }
+  .arrow { color: var(--muted); flex: none; }
+  footer {
+    margin-top: 72px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
+  footer a { color: var(--muted); }
+  footer a:hover { color: var(--accent); }
+</style>
+<main>
+  <header>
+    <p class="handle">Michael Kaufmann</p>
+    <h1>Open-Source-Software</h1>
+    <p class="lead">Werkzeuge rund um Wissensgraphen und persönliches Wissensmanagement – frei verfügbar auf GitHub.</p>
+  </header>
+
+  <section>
+    <h2>Aktuell</h2>
+    <a class="featured" href="https://kaufmanm.github.io/tagwerk/">
+      <span class="tag">Habit-Tracker</span>
+      <h3>Tagwerk</h3>
+      <p>Ein Habit-Tracker mit vielen Funktionen – gratis, ohne Cloud, ohne Abo und Open Source.</p>
+      <ul class="chips"><li>Gratis</li><li>Keine Cloud</li><li>Kein Abo</li><li>Open Source</li></ul>
+      <span class="cta">Tagwerk öffnen →</span>
+    </a>
+    <p class="source"><a href="https://github.com/kaufmanm/tagwerk">Quellcode auf GitHub</a> · MIT-Lizenz</p>
+  </section>
+
+  <section>
+    <h2>Weitere Projekte</h2>
+    <ul class="projects">
+      <li><a href="https://github.com/property-graph-markdown/specification">
+        <span><span class="name">Property Graph Markdown</span><br><span class="desc">Spezifikation</span></span>
+        <span class="arrow">→</span></a></li>
+      <li><a href="https://github.com/property-graph-markdown/obsidian-viewer">
+        <span><span class="name">Property Graph Markdown Viewer</span><br><span class="desc">Plugin für Obsidian</span></span>
+        <span class="arrow">→</span></a></li>    </ul>
+  </section>
+
+  <footer>
+    <span>© 2026 Michael Kaufmann</span>
+    <a href="https://github.com/kaufmanm">GitHub</a>
+  </footer>
+</main>
+
+</body></html>
